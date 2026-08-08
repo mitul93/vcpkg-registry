@@ -1,0 +1,33 @@
+{
+	"name": "${localWorkspaceFolderBasename}",
+	"build": {
+		"context": "..",
+		"dockerfile": "Containerfile",
+		"args": {
+			"__REPOSITORY_NAME": "${localWorkspaceFolderBasename}",
+			"CACHE_BUST": "0"
+		}
+	},
+	"containerUser": "devcontainer",
+	"userEnvProbe": "loginInteractiveShell",
+	"updateRemoteUserUID": true,
+	"runArgs": [
+		"--rm",
+		"-it",
+		"--memory",
+		"4g",
+		"--memory-swap",
+		"4g",
+		"--cpus",
+		"2"
+	],
+	"workspaceFolder": "/${localWorkspaceFolderBasename}",
+	"workspaceMount": "source=${localWorkspaceFolder},target=/${localWorkspaceFolderBasename},type=bind,consistency=cached",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-vscode.cmake-tools"
+			]
+		}
+	}
+}
