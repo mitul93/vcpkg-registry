@@ -3,7 +3,7 @@ vcpkg_from_github(
     REPO NVIDIA/nvbench
     # renovate: depName=NVIDIA/nvbench track=vcpkg-source
     REF e57ecad88325d3e4d791ea2cfbc5db31f0b08b7e
-    # renovate: depName=NVIDIA/nvbench track=sha512 
+    # renovate: depName=NVIDIA/nvbench track=sha512
     SHA512 cbe8092997f94aff59cdcdbc68586258797a1c4c20de14144a9c449fb1fde38df1ebb541175af0948ce4942b6419c83efbaedfce0ac4f15cd1a76a2183c096f2
     HEAD_REF main
 )
