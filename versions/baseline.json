@@ -1,3 +1,8 @@
 {
-  "default": {}
+  "default": {
+    "nvbench": {
+      "baseline": "2026-07-28",
+      "port-version": 0
+    }
+  }
 }
