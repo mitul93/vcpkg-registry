@@ -1,0 +1,13 @@
+{
+    "[json]": {
+        "editor.defaultFormatter": null,
+        "editor.formatOnSave": false
+    },
+    "editor.detectIndentation": false,
+    "editor.formatOnSave": true,
+    "telemetry.feedback.enabled": false,
+    "telemetry.editStats.details.enabled": false,
+    "telemetry.editStats.showDecorations": false,
+    "telemetry.editStats.enabled": false,
+    "editor.experimental.treeSitterTelemetry": false,
+}
